@@ -1,0 +1,21 @@
+{
+  "name": "fabrica-bolos-api",
+  "version": "1.0.0",
+  "description": "API REST de uma fábrica de bolos (estoque de ingredientes, produtos, pedidos e dashboard). Projeto de estudo Node.js + Express.",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed": "node src/database/seed.js",
+    "test": "node --test \"tests/**/*.test.js\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mssql": "^11.0.3"
+  }
+}

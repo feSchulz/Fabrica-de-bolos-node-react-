@@ -1,0 +1,8 @@
+# Dependências instaladas (npm install gera esta pasta)
+node_modules/
+
+# Banco de dados em arquivo JSON (gerado automaticamente na primeira execução)
+data/
+
+# Variáveis de ambiente locais (copie de .env.example se quiser usar)
+.env

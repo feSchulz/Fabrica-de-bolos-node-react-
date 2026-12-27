@@ -1,0 +1,16 @@
+# Dependências (npm install recria)
+node_modules/
+
+# Build do front
+dist/
+
+# Logs gerados ao rodar a API e o Vite
+*.log
+
+# Variáveis de ambiente locais
+.env
+.env.local
+
+# Configurações do IntelliJ (são da máquina de cada um)
+.idea/
+*.iml
